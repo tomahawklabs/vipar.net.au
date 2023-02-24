@@ -1,2 +1,2 @@
 # vipar.net.au
-Victoria Park Digital Network (VIPARnet)
+Victoria Park Astro/Radio Network (VIPARnet)
